@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@theme {
+  --font-oswald: 'Oswald', sans-serif;
+  --font-heebo: 'Heebo', sans-serif;
+  --font-montserrat: 'Montserrat', sans-serif;
+
+  --color-primary: #D49B4D;
+  --color-primary-hover: #C2893D;
+  --color-primary-light: #FBF1E4;
+  --color-primary-dark: #A36F26;
+
+  --color-hotel-gold: #D49B4D;
+  --color-hotel-sand: #E5A853;
+  --color-hotel-cream: #FAF7F2;
+  --color-hotel-dark: #0A0A0A;
+  --color-hotel-navy: #0B192C;
+}
+
+/* Base resets & typography */
+html {
+  font-family: 'Montserrat', sans-serif;
+  scroll-behavior: smooth;
+}
+
+h1, h2, h3, h4, .font-heading {
+  font-family: 'Oswald', sans-serif;
+  letter-spacing: 0.03em;
+}
+
+.font-ui {
+  font-family: 'Heebo', sans-serif;
+}
+
+.font-body {
+  font-family: 'Montserrat', sans-serif;
+}
+
+/* Hide scrollbar for tabs / clean carousels */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Custom scrollbar for modern browsers */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f1ede7;
+}
+::-webkit-scrollbar-thumb {
+  background: #D49B4D;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #b88237;
+}
